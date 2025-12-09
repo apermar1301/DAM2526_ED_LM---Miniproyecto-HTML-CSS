@@ -1,0 +1,261 @@
+/* ===== RESET CSS básico ===== */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== FUENTES ===== */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+/* ===== ESTILOS BASE ===== */
+body {
+  font-family: 'Roboto', system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f5f7fa;
+}
+
+main {
+  width: min(1100px, 90%);
+  margin: 20px auto;
+  padding-bottom: 50px;
+}
+
+/* ===== CABECERA Y MENÚ SUPERIOR ===== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #0d6efd;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.site-header h1 {
+  font-size: 1.8rem;
+  margin-left: 50px;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: white;
+  padding: 6px 10px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.main-nav a:hover {
+  background-color: #0056b3;
+  border-radius: 5px;
+}
+
+/* ===== BOTÓN HAMBURGUESA ===== */
+.open-menu {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 20;
+  font-size: 26px;
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.open-menu:hover {
+  background-color: #0056b3;
+}
+
+.open-menu.active {
+  transform: rotate(90deg);
+  background-color: #0056b3;
+}
+
+/* ===== MENÚ LATERAL DESLIZANTE ===== */
+.side-menu {
+  position: fixed;
+  top: 0;
+  left: -230px;
+  width: 230px;
+  height: 100%;
+  background-color: #0d6efd;
+  color: white;
+  padding-top: 60px;
+  transition: left 0.3s ease;
+  z-index: 15;
+}
+
+.side-menu.active {
+  left: 0;
+}
+
+.side-menu ul {
+  list-style: none;
+  padding: 0;
+}
+
+.side-menu a {
+  display: block;
+  padding: 12px 20px;
+  text-decoration: none;
+  color: white;
+  transition: background-color 0.3s;
+}
+
+.side-menu a:hover {
+  background-color: #0056b3;
+}
+
+/* ===== SECCIÓN HERO ===== */
+#hero {
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 20px;
+  margin: 20px 0;
+  padding: 20px;
+  background: linear-gradient(135deg, #6ec1e4 0%, #0d6efd 100%);
+  color: white;
+  border-radius: 10px;
+}
+#hero h2{
+  font-size: 40px;
+  text-align: center;
+}
+
+#hero p {
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+#hero img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* ===== DESTINOS POPULARES ===== */
+.destinos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.destino {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.destino img {
+  width: 100%;
+  display: block;
+}
+
+.destino h3 {
+  margin: 10px;
+  font-size: 1.2rem;
+}
+
+.destino p {
+  margin: 0 10px 10px 10px;
+}
+
+.destino:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* ===== COMIDAS DEL MUNDO ===== */
+.comidas-grid {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.comida {
+  flex: 1 1 200px;
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.comida:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* ===== CONSEJOS DE VIAJE ===== */
+#consejos ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin: 20px 0;
+}
+
+/* ===== FORMULARIO DE CONTACTO ===== */
+#contacto form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: 20px 0;
+}
+
+#contacto input,
+#contacto textarea,
+#contacto select,
+#contacto button {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+#contacto button {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#contacto button:hover {
+  background-color: #0056b3;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+.site-footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #0d6efd;
+  color: white;
+  margin-top: 40px;
+}
+
+.site-footer a {
+  color: white;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}

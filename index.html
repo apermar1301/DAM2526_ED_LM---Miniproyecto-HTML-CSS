@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelSpot – Tu guía de viajes express</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- CABECERA GLOBAL -->
+  <header class="site-header">
+    <h1>TravelSpot</h1>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#destinos">Destinos</a></li>
+        <li><a href="#comidas">Comidas</a></li>
+        <li><a href="#consejos">Consejos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- BOTÓN HAMBURGUESA -->
+  <button class="open-menu" aria-label="Abrir menú lateral">☰</button>
+
+  <!-- MENÚ LATERAL DESLIZANTE -->
+  <nav id="sideMenu" class="side-menu">
+    <ul>
+      <li><a href="#hero">Inicio</a></li>
+      <li><a href="#destinos">Destinos</a></li>
+      <li><a href="#comidas">Comidas</a></li>
+      <li><a href="#consejos">Consejos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+
+    <!-- SECCIÓN HERO -->
+    <section id="hero">
+      <h2>Descubre tu próximo destino en segundos</h2>
+      <p>Explora los destinos más increíbles del mundo con TravelSpot.</p>
+      <img src="img/hero.jpg" alt="Destinos turísticos" />
+    </section>
+
+    <!-- SECCIÓN DESTINOS POPULARES -->
+    <section id="destinos">
+      <h2>Destinos Populares</h2>
+      <div class="destinos-grid">
+        <article class="destino">
+          <img src="img/tokio.jpg" alt="Tokio, Japón">
+          <h3>Tokio – Japón</h3>
+          <p>Cultura, luces y tecnología.</p>
+        </article>
+        <article class="destino">
+          <img src="img/santorini.jpg" alt="Santorini, Grecia">
+          <h3>Santorini – Grecia</h3>
+          <p>Relax, fotos increíbles y comida mediterránea.</p>
+        </article>
+        <article class="destino">
+          <img src="img/nueva-york.jpg" alt="Nueva York, EE.UU.">
+          <h3>Nueva York – EE.UU.</h3>
+          <p>Rascacielos, Broadway y Central Park.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECCIÓN COMIDAS DEL MUNDO -->
+    <section id="comidas">
+      <h2>Comidas del Mundo</h2>
+      <div class="comidas-grid">
+        <div class="comida">
+          <h3>Italia</h3>
+          <p>Pizza napolitana</p>
+        </div>
+        <div class="comida">
+          <h3>Japón</h3>
+          <p>Ramen</p>
+        </div>
+        <div class="comida">
+          <h3>México</h3>
+          <p>Tacos al pastor</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN CONSEJOS DE VIAJE -->
+    <section id="consejos">
+      <h2>Consejos de Viaje</h2>
+      <ul>
+        <li>Optimiza tu maleta con lo esencial.</li>
+        <li>Usa apps para organizar tus viajes.</li>
+        <li>Encuentra vuelos baratos con antelación.</li>
+      </ul>
+    </section>
+
+    <!-- SECCIÓN FORMULARIO DE CONTACTO -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="site-footer">
+    <p><a href="#hero">&copy; 2025 TravelSpot – Inspirando viajeros</a></p>
+  </footer>
+
+  <!-- Tu JavaScript ya incluido -->
+  <script>
+    const sideMenu = document.getElementById("sideMenu");
+    const toggleBtn = document.querySelector(".open-menu");
+
+    toggleBtn.addEventListener("click", () => {
+      sideMenu.classList.toggle("active");
+      toggleBtn.classList.toggle("active");
+
+      toggleBtn.textContent =
+        sideMenu.classList.contains("active") ? "✖" : "☰";
+    });
+  </script>
+
+</body>
+</html>
